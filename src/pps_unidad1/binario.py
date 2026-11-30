@@ -9,10 +9,11 @@ def esBinario(strbinario):
     return True
 
 
-numero = input("Introduce un número binario: ")
+if __name__ == "__main__":
+    numero = input("Introduce un número binario: ")
 
-if esBinario(numero):
-    decimal = int(numero, 2)
-    print("El número en decimal es:", decimal)
-else:
-    print("El número introducido no es binario.")
+    if esBinario(numero):
+        decimal = int(numero, 2)
+        print("El número en decimal es:", decimal)
+    else:
+        print("El número introducido no es binario.")
